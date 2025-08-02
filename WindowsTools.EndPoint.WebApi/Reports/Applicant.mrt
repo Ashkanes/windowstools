@@ -1,0 +1,877 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="2">
+      <ReportObject Ref="2" type="Stimulsoft.Report.Dictionary.StiBusinessObject" isKey="true">
+        <Alias>ReportObject</Alias>
+        <BusinessObjects isList="true" count="0" />
+        <Category />
+        <Columns isList="true" count="19">
+          <value>ORIGINAL,Id,Id,Id,System.String,c516f39d714944a693cc77a4b7f3dba0</value>
+          <value>ORIGINAL,ApplicantLoanDocumentPeriodType,ApplicantLoanDocumentPeriodType,ApplicantLoanDocumentPeriodType,System.String,_x0034_bf5172eab9a45369147fc00092613af</value>
+          <value>ORIGINAL,RegisterDate,RegisterDate,RegisterDate,System.String,d420cf3068ad4d41bc509d7feb7c546d</value>
+          <value>ORIGINAL,NumberGuarantors,NumberGuarantors,NumberGuarantors,System.String,cc71bb86c2b843a796ba4dae2ad217a0</value>
+          <value>ORIGINAL,FirstName,FirstName,FirstName,System.String,b341fa46c12a411eba05806e3c911ae9</value>
+          <value>ORIGINAL,LastName,LastName,LastName,System.String,c45adfc5fd9c49db998b07d8043d84a4</value>
+          <value>ORIGINAL,NationalCode,NationalCode,NationalCode,System.String,_x0031_08d3bc679f94a49ae2c2ec747ed8b06</value>
+          <value>ORIGINAL,AccountNumber,AccountNumber,AccountNumber,System.String,dbdc93a6456d4bbc8886931dba21bcae</value>
+          <value>ORIGINAL,AveragingPeriod,AveragingPeriod,AveragingPeriod,System.String,_x0034_c6d5d11483d4f03b2559810691abed5</value>
+          <value>ORIGINAL,ConsumedScore,ConsumedScore,ConsumedScore,System.String,_x0030_2194484ae664b70bf6d43b7f0d7e737</value>
+          <value>ORIGINAL,FacilityDealType,FacilityDealType,FacilityDealType,System.String,c416f9ecbe8f4d4fa7e4758a9b6f8221</value>
+          <value>ORIGINAL,ConsumedScoreGrantedFacilityAmount,ConsumedScoreGrantedFacilityAmount,ConsumedScoreGrantedFacilityAmount,System.String,_x0035_3ea6dbf2dcf4dcab7a7fd1c3aad059a</value>
+          <value>ORIGINAL,ProfitRate,ProfitRate,ProfitRate,System.String,c02e210fc81e49ccae2f95318f2f27fb</value>
+          <value>ORIGINAL,NumberInstallment,NumberInstallment,NumberInstallment,System.String,e0c10ff5e62b43cbb8774a8509bbfebd</value>
+          <value>ORIGINAL,CreditRate,CreditRate,CreditRate,System.String,_x0031_04b1d0b750949f7bf91b58119c2197e</value>
+          <value>ORIGINAL,InstallmentsAmount,InstallmentsAmount,InstallmentsAmount,System.String,bfdfaa00d6cd40a5b0ae41923c5d510b</value>
+          <value>ORIGINAL,AccountGroupTitle,AccountGroupTitle,AccountGroupTitle,System.String,_x0034_e6635303dee4f07bc5ba3584d877620</value>
+          <value>ORIGINAL,BranchName,BranchName,BranchName,System.String,_x0039_4fea3ee069c49308de8316c4eec0b5c</value>
+          <value>BranchCode,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Guid>dda654b3bb2340fca18c5a6a53971f86</Guid>
+        <Name>ReportObject</Name>
+      </ReportObject>
+      <ReportObjectDetails Ref="3" type="Stimulsoft.Report.Dictionary.StiBusinessObject" isKey="true">
+        <Alias>ReportObjectDetails</Alias>
+        <BusinessObjects isList="true" count="0" />
+        <Category>ReportObjectDetails</Category>
+        <Columns isList="true" count="1">
+          <value>Document,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Guid>760dae8fb96248809c3f68dec1fe7962</Guid>
+        <Name>ReportObjectDetails</Name>
+      </ReportObjectDetails>
+    </BusinessObjects>
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="0" />
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>5bca55573e59441aa287c448929f8d81</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page2 Ref="4" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="7">
+        <PageHeaderBand1 Ref="5" type="PageHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.4,19,2.4</ClientRectangle>
+          <Components isList="true" count="1">
+            <Image3 Ref="6" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.2,3,2.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <ImageBytes>iVBORw0KGgoAAAANSUhEUgAAAGQAAABRCAMAAAATi/N4AAAAAXNSR0IB2cksfwAAAAlwSFlzAAAu
+IwAALiMBeKU/dgAAAwBQTFRFAAAADE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i3Pui6AAAAQB0Uk5T
+AAU5DMjvTvPdUy0CBMPtMtn/V/07A9dACz+vSLT7UF8wEOQewHYNCNB+i3C3aPgnHfH1JfcGjJ2o
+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</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image3</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+            </Image3>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>PageHeaderBand1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </PageHeaderBand1>
+        <ReportTitleBand1 Ref="7" type="ReportTitleBand" isKey="true">
+          <Border>None;Black;2;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,3.6,19,0.8</ClientRectangle>
+          <Components isList="true" count="1">
+            <Text5 Ref="8" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0,0,19,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),13</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.2</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text5</Name>
+              <Page isRef="4" />
+              <Parent isRef="7" />
+              <Text>بسمه تعالي
+</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text5>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>ReportTitleBand1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <UseParentStyles>True</UseParentStyles>
+        </ReportTitleBand1>
+        <DataBand1 Ref="9" type="DataBand" isKey="true">
+          <Border>None;[38:38:38];1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid>dda654b3bb2340fca18c5a6a53971f86</BusinessObjectGuid>
+          <ClientRectangle>0,5.2,19,2.6</ClientRectangle>
+          <Components isList="true" count="12">
+            <Text1 Ref="10" type="Text" isKey="true">
+              <Border>All;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,19,2.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+            </Text1>
+            <Text2 Ref="11" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.4,0,4.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>مشخصات متقاضی تسهیلات/وام</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text2>
+            <Text9 Ref="12" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16,0.8,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text9</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>کد ملی </Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text9>
+            <Text10 Ref="13" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.4,0.8,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>نام</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text10>
+            <Text11 Ref="14" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4,0.8,1.8,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text11</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>رتبه اعتباری</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text11>
+            <Text12 Ref="15" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12,0.8,4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text12</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>{ReportObject.NationalCode}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text12>
+            <Text13 Ref="16" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.8,0.8,4.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text13</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>{ReportObject.FirstName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text13>
+            <Text14 Ref="17" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.4,0.8,3.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>{ReportObject.CreditRate}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text14>
+            <Text15 Ref="18" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16,1.4,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>شماره حساب ممتاز</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text15>
+            <Text16 Ref="19" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12,1.4,4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>{ReportObject.AccountNumber}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text16>
+            <Text17 Ref="20" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.4,1.4,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text17</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>نام خانوادگی</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text17>
+            <Text18 Ref="21" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.8,1.4,4.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text18</Name>
+              <Page isRef="4" />
+              <Parent isRef="9" />
+              <Text>{ReportObject.LastName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text18>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="0" />
+        </DataBand1>
+        <DataBand5 Ref="22" type="DataBand" isKey="true">
+          <Border>None;[38:38:38];1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid>dda654b3bb2340fca18c5a6a53971f86</BusinessObjectGuid>
+          <ClientRectangle>0,8.6,19,3.2</ClientRectangle>
+          <Components isList="true" count="20">
+            <Text7 Ref="23" type="Text" isKey="true">
+              <Border>All;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0.6,19,3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Right</HorAlignment>
+              <LineSpacing>1.4</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text7</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>
+
+</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+            </Text7>
+            <Text19 Ref="24" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.2,0,4.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>نوع حساب و تسهیلات درخواستی</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text19>
+            <Text20 Ref="25" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>17,0.8,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text20</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>نوع حساب</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text20>
+            <Text21 Ref="26" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12.4,0.8,4.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text21</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.AccountGroupTitle}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text21>
+            <Text22 Ref="27" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10,0.8,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text22</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>شماره حساب ممتاز</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text22>
+            <Text23 Ref="28" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.4,0.8,3.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text23</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.AccountNumber}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text23>
+            <Text24 Ref="29" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.6,0.8,2.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text24</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>مدت میانگین گیری</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text24>
+            <Text25 Ref="30" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.8,3.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text25</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.AveragingPeriod} ماه</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text25>
+            <Text26 Ref="31" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>17,1.4,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text26</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>تعداد امتیاز</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text26>
+            <Text27 Ref="32" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12.4,1.4,4.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text27</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.ConsumedScore}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text27>
+            <Text28 Ref="33" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10,1.4,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text28</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>نوع تسهیلات/وام</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text28>
+            <Text29 Ref="34" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.4,1.4,3.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text29</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.FacilityDealType}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text29>
+            <Text30 Ref="35" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.8,1.4,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text30</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>مبلغ تسهیلات وام</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text30>
+            <Text31 Ref="36" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,1.4,3.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text31</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.ConsumedScoreGrantedFacilityAmount} ریال</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text31>
+            <Text32 Ref="37" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>17,2,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text32</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>نرخ سود</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text32>
+            <Text33 Ref="38" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12.4,2,4.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text33</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.ProfitRate}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text33>
+            <Text34 Ref="39" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10,2,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text34</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>مدت باز پرداخت</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text34>
+            <Text35 Ref="40" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.4,2,3.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text35</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.NumberInstallment} ماه</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text35>
+            <Text4 Ref="41" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4,2,2.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>مبلغ اقساط وام</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text4>
+            <Text6 Ref="42" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,2,3.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text6</Name>
+              <Page isRef="4" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.InstallmentsAmount} ریال</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text6>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand5</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="0" />
+        </DataBand5>
+        <MainData Ref="43" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid>dda654b3bb2340fca18c5a6a53971f86</BusinessObjectGuid>
+          <CanGrow>False</CanGrow>
+          <ClientRectangle>0,12.6,19,3.6</ClientRectangle>
+          <Components isList="true" count="2">
+            <Text8 Ref="44" type="Text" isKey="true">
+              <Border>Top, Left, Right;[38:38:38];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0,0,19,3.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,12,Bold</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.5</LineSpacing>
+              <Margins>5,5,5,5</Margins>
+              <Name>Text8</Name>
+              <Page isRef="4" />
+              <Parent isRef="43" />
+              <Text>با توجه به درخواست شما در تاریخ {ReportObject.RegisterDate} مبنی بر دریافت تسهیلات طرح ممتاز بر اساس امتیاز کسب شده، تسهیلات تخصیصی به شما مطابق با شرایط مندرج در این برگه اعلام می گردد.
+جهت تشکیل و تکمیل پرونده تسهیلات لازم است ظرف مدت {ReportObject.ApplicantLoanDocumentPeriodType} با ارائه مدارک و مستندات ذیل به {ReportObject.BranchName}({ReportObject.BranchCode}) مراجعه فرمایید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text8>
+            <Text36 Ref="45" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>15.4,3,3.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Fantezy,10,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text36</Name>
+              <Page isRef="4" />
+              <Parent isRef="43" />
+              <Text>مدارک مورد نیاز</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+            </Text36>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>MainData</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <RightToLeft>True</RightToLeft>
+          <Sort isList="true" count="0" />
+        </MainData>
+        <DataBand2 Ref="46" type="DataBand" isKey="true">
+          <Border>Left, Right;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid>760dae8fb96248809c3f68dec1fe7962</BusinessObjectGuid>
+          <ClientRectangle>0,17,19,0.6</ClientRectangle>
+          <Components isList="true" count="1">
+            <Text3 Ref="47" type="Text" isKey="true">
+              <Border>None;[0:0:0];1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.6,0,17.8,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="4" />
+              <Parent isRef="46" />
+              <Text>{ReportObjectDetails.Document}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text3>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand2</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="0" />
+        </DataBand2>
+        <DataBand3 Ref="48" type="DataBand" isKey="true">
+          <Border>Left, Right, Bottom;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,18.4,19,0.8</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand3</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="0" />
+        </DataBand3>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>84c6372608c944799af2c092435f0ccd</Guid>
+      <Margins>1,1,1,1</Margins>
+      <Name>Page2</Name>
+      <PageHeight>29.7</PageHeight>
+      <PageWidth>21</PageWidth>
+      <Report isRef="0" />
+      <RightToLeft>True</RightToLeft>
+    </Page2>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>4/14/2025 3:50:48 PM</ReportChanged>
+  <ReportCreated>11/16/2022 10:24:50 AM</ReportCreated>
+  <ReportFile>E:\MyProjects\WindowsTools\WindowsTools.EndPoint.WebApi\Reports\Applicant.mrt</ReportFile>
+  <ReportGuid>d15a10886b254f6195f4c55ffaa103a2</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2020.2.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

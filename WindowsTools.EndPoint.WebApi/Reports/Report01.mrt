@@ -1,0 +1,356 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="1">
+      <ReportObject Ref="2" type="Stimulsoft.Report.Dictionary.StiBusinessObject" isKey="true">
+        <Alias>ReportObject</Alias>
+        <BusinessObjects isList="true" count="0" />
+        <Category>ReportObject</Category>
+        <Columns isList="true" count="1">
+          <value>ORIGINAL,Property1,Property1,Property1,System.String,_x0036_2758f6284fc4b6bbecc97e80bcc3be0</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Guid>86f59ceeee2e4320abf7d31c00b2c20c</Guid>
+        <Key>3c95c92f826649fdb2af6e8a4d663e54</Key>
+        <Name>ReportObject</Name>
+      </ReportObject>
+    </BusinessObjects>
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="0" />
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="1">
+      <value>,Variable1,Variable1,,System.String,,False,False,False,False</value>
+    </Variables>
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>8526ae9fde46487aa02d8235aaa86e37</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="12">
+        <Image1 Ref="4" type="Image" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>1,9.9,1.4,0.9</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <HorAlignment>Center</HorAlignment>
+          <Margins>0,0,0,0</Margins>
+          <Name>Image1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <VertAlignment>Center</VertAlignment>
+        </Image1>
+        <Text3 Ref="5" type="Text" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>3.4,10.1,0.7,0.2</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>Arial,8,Bold</Font>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text3</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>Property1 : </Text>
+          <TextBrush>Black</TextBrush>
+          <Type>Expression</Type>
+        </Text3>
+        <Text4 Ref="6" type="Text" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>3.4,10.5,0.7,0.2</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>Arial,8,Bold</Font>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text4</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>Variable1 :
+</Text>
+          <TextBrush>Black</TextBrush>
+          <Type>Expression</Type>
+        </Text4>
+        <Text5 Ref="7" type="Text" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0.2,9.9,0.5,0.2</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>Arial,8,Bold</Font>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text5</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>Image1</Text>
+          <TextBrush>Black</TextBrush>
+          <Type>Expression</Type>
+        </Text5>
+        <Text7 Ref="8" type="Text" isKey="true">
+          <AllowHtmlTags>True</AllowHtmlTags>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0.2,3.6,7.2,1.7</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>B Nazanin,14</Font>
+          <HorAlignment>Width</HorAlignment>
+          <LineSpacing>1.5</LineSpacing>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text7</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>عطاء الله "موافقت" نمود به منظور افزایش قدرت خرید مشتریان و تکمیل سبد محصولات و خدمات بانک، امکان خرید اقساطی کالا و خدمات تا سقف 2 میلیارد ریال، متناسب با میزان خرید و به صورت اقساطی (از شبکه پذیرندگی حضوري و آنلاین آسان خرید) را با اخذ تضامین مربوطه، امکانپذیر سازد.در این محصول پرداخت مبلغ کالا و خدمات به صورت اقساط توافق شده خریدار با فروشنده صورت می پذیرد. </Text>
+          <TextBrush>Black</TextBrush>
+          <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+          <TextQuality>Wysiwyg</TextQuality>
+          <Type>Expression</Type>
+        </Text7>
+        <Text8 Ref="9" type="Text" isKey="true">
+          <AllowHtmlTags>True</AllowHtmlTags>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0.2,5.8,7.2,1.8</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>B Zar,14</Font>
+          <HorAlignment>Width</HorAlignment>
+          <LineSpacing>1.5</LineSpacing>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text8</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>عطاء الله موافقت نمود به منظور افزایش قدرت خرید مشتریان و تکمیل سبد محصولات و خدمات بانک، &lt;b&gt;امکان خرید اقساطی کالا &lt;b/&gt;و خدمات تا سقف 2 میلیارد ریال، متناسب با میزان خرید و به صورت اقساطی (از شبکه پذیرندگی حضوري و آنلاین آسان خرید) را با اخذ تضامین مربوطه، امکانپذیر سازد.در این محصول پرداخت مبلغ کالا و خدمات به صورت اقساط توافق شده خریدار با فروشنده صورت می پذیرد. </Text>
+          <TextBrush>Black</TextBrush>
+          <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+          <TextQuality>Wysiwyg</TextQuality>
+          <Type>Expression</Type>
+        </Text8>
+        <Text6 Ref="10" type="Text" isKey="true">
+          <AllowHtmlTags>True</AllowHtmlTags>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0.2,1.8,7.2,1.7</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>B Titr,12</Font>
+          <HorAlignment>Width</HorAlignment>
+          <LineSpacing>1.5</LineSpacing>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text6</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>عطاء الله "موافقت" نمود به منظور افزایش قدرت خرید مشتریان و تکمیل سبد محصولات و خدمات بانک، امکان خرید اقساطی کالا و خدمات تا سقف 2 میلیارد ریال، متناسب با میزان خرید و به صورت اقساطی (از شبکه پذیرندگی حضوري و آنلاین آسان خرید) را با اخذ تضامین مربوطه، امکانپذیر سازد.در این محصول پرداخت مبلغ کالا و خدمات به صورت اقساط توافق شده خریدار با فروشنده صورت می پذیرد. </Text>
+          <TextBrush>Black</TextBrush>
+          <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+          <TextQuality>Wysiwyg</TextQuality>
+          <Type>Expression</Type>
+        </Text6>
+        <Text1 Ref="11" type="Text" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>4.2,10.1,1.8,0.2</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>Arial,8</Font>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>{ReportObject.Property1}</Text>
+          <TextBrush>Black</TextBrush>
+        </Text1>
+        <Text2 Ref="12" type="Text" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>4.2,10.5,1.8,0.2</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>Arial,8</Font>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text2</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>{Variable1}</Text>
+          <TextBrush>Black</TextBrush>
+        </Text2>
+        <Text9 Ref="13" type="Text" isKey="true">
+          <AllowHtmlTags>True</AllowHtmlTags>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0.1,7.9,7.2,1.7</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <Font>B Yekan,12</Font>
+          <HorAlignment>Width</HorAlignment>
+          <LineSpacing>1.5</LineSpacing>
+          <Margins>0,0,0,0</Margins>
+          <Name>Text9</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Text>عطاء الله موافقت نمود به منظور افزایش قدرت خرید مشتریان و تکمیل سبد محصولات و خدمات بانک، &lt;b&gt;امکان خرید اقساطی کالا &lt;b/&gt;و خدمات تا سقف 2 میلیارد ریال، متناسب با میزان خرید و به صورت اقساطی (از شبکه پذیرندگی حضوري و آنلاین آسان خرید) را با اخذ تضامین مربوطه، امکانپذیر سازد.در این محصول پرداخت مبلغ کالا و خدمات به صورت اقساط توافق شده خریدار با "فروشنده" صورت می پذیرد. </Text>
+          <TextBrush>Black</TextBrush>
+          <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+          <TextQuality>Wysiwyg</TextQuality>
+          <Type>Expression</Type>
+        </Text9>
+        <ReportTitleBand1 Ref="14" type="ReportTitleBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.2,7.47,1</ClientRectangle>
+          <Components isList="true" count="2">
+            <Text19 Ref="15" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.1,0.2,2.1,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Titr,20</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="3" />
+              <Parent isRef="14" />
+              <Text>به نام خدا</Text>
+              <TextBrush>Black</TextBrush>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text19>
+            <Image3 Ref="16" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.1,0,1.11,0.92</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <ImageBytes>iVBORw0KGgoAAAANSUhEUgAAAGQAAABRCAMAAAATi/N4AAAAAXNSR0IB2cksfwAAAAlwSFlzAAAu
+IwAALiMBeKU/dgAAAwBQTFRFAAAADE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i
+DE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2iDE2i3Pui6AAAAQB0Uk5T
+AAU5DMjvTvPdUy0CBMPtMtn/V/07A9dACz+vSLT7UF8wEOQewHYNCNB+i3C3aPgnHfH1JfcGjJ2o
+aadvIihH6FuWERrrF0Xaq4144Rs+sHuPcs1a5/4PIMxzgNUVWIrBSvYxYoSjN+ZSh8puagchNeDp
+8hYUa3QBqtKQvgqIRDPRgay7uHmYH7OfYMXu+YIZ/KScjp6iXEa2Em2D38IpWewuUWaSLE3exjaU
+pYZJCZOVsRjwIz18VmNksrzLTL1deqkrv+LYE0E8JA6mfc5343GZoGdVm8nPQ7VlSzjHbHWFL9sc
+1k/U9MSJOmGtf5o0JtxeVPq60+qXkbnlQqGuKhK4iLkAAApqSURBVHic5dl7PJRZHwDwc3Jp7QiZ
+rNC4RKaQUe5TSowtoiKaLkq1LiNZxcolGdewySW22WL1aa0iJckiZcmdJFZyiZDLDGJriSS8z+SS
+ZJgd01/v+eM8z3l+Z853nuc5z5nznIHgPyQI4QgnhO8Xw/ejPHCA+c8xXRMFxxZB+EYAwl70KAeE
+w9ydy2nsRVB8ELavgPAl5xK+FvQoP4T/CL7lhbCejQi2fUXn8ho5qmi1QvuKKrQYcuFg3WrYKN6J
+ecQuRFiiVL0eW6xZK/IMXyNXgB5WhM1DXZuqFJ/JQ/gXexDdeiyEj9TuibxTz9Av1kxDa0CYr5Wy
+M3dzskad9m12IFCYZpKtk6GPXKHnsvH7MvSvobdBmGr0u0XKzquc5uWDG2MWjvwAo3fmmkaJDpq9
+LtO7RErYS0ET0w2uHYAF1Tbw9751HWaP8xaK6ClAeItPVhJGWyHnEmhxx/YsmgRhpD284ODtFQat
+UKFyBQtFUK4hTnAk9N2Z86TwfgACHq93Rzv7nQmU3xEgW3IutkteH1KHIscWhITAYOcPXv5ji0KN
+c1DIZXHhX2KPxhYqHCETHpo0169L0az1Pf4LPLYQhOKukUFxCwwxPA+sVK3pR1StrdCkWn33rt9e
+L20NCzlq22WQ3yfzYK7HZT7kimNo2EnH0EP0/diD9Hx5cEdosLV74KUOMbJPe2RgG2ZPonWU6QLO
+RLXZIEVDMY7kQS94rvoWmgDUH/9aIHfKcKtg8f3R4ad3vB2id4miPLUiWEZ2vZLl14HQxHq8iR+7
+DyLD5LaJoLSjR3xE5W+nTQPXDp7dOsoqoncgKcU/OCFLr9eue7y6sFkkmOpJohyOuZykh2k/62Sb
+3tJmFcFe3pVEWNVpv/r2N7FIMTcxAvCcXhGuqRTQRA/j97decXbN2d8jQrh21YRVxD6z06OvRWn5
+DyJk5Kbr+BS1EnzQQ65P200PNQJQ2CK5gT89TXCRmxdVuQuvziJiWyjeYra1KP8NkLyMkI3C1Iwf
+xGVlYE2t9kM/YPsSZSpN2p1tb9cfew33dyxrCApDjj5njalI6rFMoH9PF9E856pfG26aORrpri4A
+Z0yL+4ruKvJyQE6+tpoDkSwiRZtd3ALvv6Nsyqbq0w+4U/K8NVQqc2HH5Q49gPPkCWmNiUgs9z11
+KTmPwrgPz325OMihmsOVD+MObP+JS2s1AMlrjKnKJMWNw8otpgGAuPOEXYPy9sZaDC7ZmDDI+Ad/
+TsTcR1pkqGxEvu6s3ApH9WAJEBJ8mELiUiO9tX39Jg44FZxu8MZycWzA1+6B66KMWUOcavn6fn1Q
+WF2qeFIyUHy3LhC04CzVv5jQbrXMJbgWoMxKj2NOeN9vq9vT69GX7s4aIiTAL1u3d5/TetV+S0u7
+ZDtgftiTf7TKtUR5qGTlEm+Qmn6a9nSl+Y/7kmvvFl4/yRoCUPXxZaN6BhZ5LeXWj7vXEou3xBIo
+qK7kVWd493WYaWrzf2h/UVDkW27Cd1X4GKs3PstVmcx9OKMzTPVI0J1FYnj5w9mqx5UL0RtEBOJy
+7tLaJWNitmAHd2zRwPwj5v2GRcS7ZuyE3AflXpsz3Q8X3bsOiJ05wHC/Ue/FoI9hrO9QRnHesaa+
+MjMXvHIdi0ixlp2X6Bb84ZUCNywzO7b2g4sqap9V6DFOx3VToxf7Ps/RZ9zMPEO9FlXJkigCBSMd
+MF48SQ0XsPkyH95Oixe5U5PjXTuFWuIvdrOMfOvcvqSn9/yyNLzt0e3SFmf4UJWDRsQNUnsVEuhh
+oUcDurH3TL5ZszqnnOVRGEjhcwJSiHn4ct+o6/74k60eakBI3uCJbBG1ih6+lRp/4htqppt/YEjp
+HK3M9xvvWdLeU3U+/Bx3tOA27p7CZ80fj/b1qDyIEIujeb5qpanuit2rV2KzkIkE2DNcmXEkB45U
+43pHjvoUtkGkY/GcfJIuxKsWFySwpo3YuOyyyKqTj+dqY14k+1z4M4HEXSv/FHnWwl3+/Xceu8mO
+Iz4GZO2XsRGZeiuzYIeh2+7Uh/cXhNhrFYobdl79EVsTIvoSVICANoUl+biqUQyQWkvwdBPcdjwX
+YzM092R4/mmq7Isliu9HBkY4+NcYfqjcmfTE4JrC9v40k7jfXtTQ1qY0a/AVZPXO3QQTs/rWOjOg
+ltIsZBhXUX5Te/hvZWcJBUhs9SgrDbBxlrFMHrD8ZZ4WmHkJ4tj4NwDNtNoNm7zUylTKUp4rKUg5
+AdVzXI0440IABhczHrWYRzS5/embkCsNfz2W/zkKVAlg0jf1YnADYJB+PPbCYjYg/oINnVrPy/3i
+724Ydjgo4Vc1kOYPzIe5jMwOGVUc9RgrEWYDYiC+PjwIBaiFiXnkVouCx1cFc8nlnqHquJCAJ5Xv
+SrI7fNmAlPOVhlV9H+aPUacQ03gk67yPmoU+jTeMDo9JLDp7CdgXsQNZlW5tLu9rRKElaQGedVx+
+aYOtaWNEjJ8dTxA8BW7kRLMD0bwdNVe4AefIBgQ7TyOtfmxAFpz+v5AKCgCRbwXYgKCaaPI02e3Y
+l8qHZjZXpgcA4caXX0dJsqxS85+fh/y63jOJPEXLAY8LV3YjDzh1xuISA0Tv6DGk56kEYoDHvUzm
+kED6fO0vAv0dtpuTKaRbFsnIKkZI7uTBHLKCPp26eKofac9JY3ZEd9qUusrvrcS/dMQEh+Q8Hcwh
+4suaQOvYFTIAx27OmHBOIu+njbYW8TSpAnkAGp84N4GBmAPMIcCzBQQLueirZgrjZ9RhgAAnC5TT
+nTExGKP03ZwGU12YETItCR3aDEDYpw5jj3wEWE9WYRNiKKMEwOXCqTKFB8keTf72Qwk7Rm379Dck
+IRt+m0nklPlEJC1oJqKkcwV51Nqmyln0VaOs9ZPI+iZGyGLaDRtkUyFBR4DxtNXMZSNgqcqNWRHK
+0t0BmfkzkcAg5hBHcvRkoIUzBBBiO7Omal6/P4lIL20EgDQaNAOp3c/oVKYQ/2B6UVJ7MiCGTF7I
+QKByqqac1SQiSF9BIry+PwMBf0qJY+ZGvp9lxl7Ai/tUsD07iVDo79nS/9bPRAA2ijjrgtho9wTC
+G+b8RdDtdu1sCHT9FblB2TPvyawnMZEmEJCwQ/TzAJnEc2q/9iwIuJQRL8LR/V+QLRXjCLiEryFM
+O37LwR7pLkYRfBNlmd55uvAchs539yaQeRNLSMo2KwBefXyCwyyYQHBcSNfdcXPqxfgjMrWOywAh
+hslN7CnLXRjfMRSRSHiBtFL6/MvqnEuJSI4ZbB+foK1S+4gopqYwibi6ji+eSv1hCBbtRUYjUsLs
+H5FunNp9Nyj22b9q8yGV4efHd3pkkCz1SD0jhLDu3DRkY6LctBgDRElsiL5RqJz6M6l5HZ3c3MQI
+8XpU3fwJcRH1mh8R2vpxWL/76c+3VF1RQKh+xuBy8WKoTdwCw1MI0CU59s+HzJIkl+s+WY/MerXc
+voyJvtNE7pzOhVfjtyIAeRkWqnY4+N+RBaSvjKTukX/0lREdh8NgTKLy6yIvXB4AkC//dZFwLyRr
+9w76qsjOXCRTz/i6Z6K39yewNFsC/A9+kjItKYWkGQAAAABJRU5ErkJggg==</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image3</Name>
+              <Page isRef="3" />
+              <Parent isRef="14" />
+            </Image3>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>ReportTitleBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+        </ReportTitleBand1>
+        <DataBand1 Ref="17" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid>86f59ceeee2e4320abf7d31c00b2c20c</BusinessObjectGuid>
+          <ClientRectangle>0,1.6,7.47,0.1</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </DataBand1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>38ece2eb33934eef8fb65f2d1d9eb309</Guid>
+      <Margins>0.4,0.4,0.4,0.4</Margins>
+      <Name>Page1</Name>
+      <PageHeight>11.69</PageHeight>
+      <PageWidth>8.27</PageWidth>
+      <PaperSize>A4</PaperSize>
+      <Report isRef="0" />
+    </Page1>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>4/15/2025 10:49:44 AM</ReportChanged>
+  <ReportCreated>1/19/2025 10:38:09 AM</ReportCreated>
+  <ReportFile>E:\MyProjects\WindowsTools\WindowsTools.EndPoint.WebApi\Reports\Report01.mrt</ReportFile>
+  <ReportGuid>fa55a10f68234ad19bf73cc245ba484c</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Inches</ReportUnit>
+  <ReportVersion>2020.2.1.0</ReportVersion>
+  <Script>
+using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+
+            
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

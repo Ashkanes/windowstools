@@ -1,0 +1,2342 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="1">
+      <ReportObject Ref="2" type="Stimulsoft.Report.Dictionary.StiBusinessObject" isKey="true">
+        <Alias>ReportObject</Alias>
+        <BusinessObjects isList="true" count="0" />
+        <Category />
+        <Columns isList="true" count="22">
+          <value>BankRepresentativeName,System.String</value>
+          <value>BankRepresentativeNationalCode,System.String</value>
+          <value>BranchName,System.String</value>
+          <value>ContractNo,System.String</value>
+          <value>CreatedAt,System.String</value>
+          <value>FirstPartyPostalCode,System.String</value>
+          <value>FirstPartyAddress,System.String</value>
+          <value>FirstPartyPhoneNumber,System.String</value>
+          <value>ContractingPartyNationalID,System.String</value>
+          <value>SecondPartyManagementName,System.String</value>
+          <value>ManagementNationalCode,System.String</value>
+          <value>SecondPartyAddress,System.String</value>
+          <value>PhoneSecondParty,System.String</value>
+          <value>ContractSignatoryName,System.String</value>
+          <value>SecondPartyName,System.String</value>
+          <value>MemorandumSupervisor,System.String</value>
+          <value>CeilingObligation,System.String</value>
+          <value>MaxPeopleIncluded,System.String</value>
+          <value>CreatedAtFa,System.String</value>
+          <value>StartDateFa,System.String</value>
+          <value>EndDateFa,System.String</value>
+          <value>WarrantyResponsibility,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Guid>dda654b3bb2340fca18c5a6a53971f86</Guid>
+        <Name>ReportObject</Name>
+      </ReportObject>
+    </BusinessObjects>
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="0" />
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>5bca55573e59441aa287c448929f8d81</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page2 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="6">
+        <PageHeaderBand1 Ref="4" type="PageHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.4,19,3</ClientRectangle>
+          <Components isList="true" count="5">
+            <Text2 Ref="5" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,1.4,4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>{ReportObject.ContractNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text2>
+            <Text4 Ref="6" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,2,4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>{ReportObject.CreatedAtFa}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="7" type="CustomFormat" isKey="true">
+                <StringFormat>yyyy/MM/dd</StringFormat>
+              </TextFormat>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text4>
+            <Text1 Ref="8" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.2,1.4,1.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>شماره :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <Text3 Ref="9" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.2,2,1.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>تاریخ :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text3>
+            <Image4 Ref="10" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16,0.2,2.8,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <HorAlignment>Center</HorAlignment>
+              <IconColor>68, 114, 196</IconColor>
+              <ImageBytes>/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABgESAAMAAAABAAEAAAMBAAUA
+AAABAAAAVgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAuI1ESAAQAAAABAAAuIwAA
+AAAAAYagAACxj//bAEMAAgEBAgEBAgICAgICAgIDBQMDAwMDBgQEAwUHBgcHBwYHBwgJCwkICAoI
+BwcKDQoKCwwMDAwHCQ4PDQwOCwwMDP/bAEMBAgICAwMDBgMDBgwIBwgMDAwMDAwMDAwMDAwMDAwM
+DAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDP/AABEIAGQAZAMBIgACEQEDEQH/xAAf
+AAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEF
+EiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJ
+SlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEB
+AAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIy
+gQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNk
+ZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfI
+ycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AP38ooooAKKKa7be+KAH
+UV4T+2z/AMFBPA37Dnwa8V+LtdkuvEMng1bF9T0bQ3huNSslvZHitJJ42dTDFLJHIqyPgMUYLuII
+r51/a3/4KbfETwTc/tbeH/DFr4c0e++Cvhnw/wCIPCWqGFr19VhvQJLqeVGYRlVB8tVUcEFiWyFX
+0sJlOJxFnCOjtq9FvFfnKPydzCpiKdP4n/Wr/Rn6AUV+ZPhf/gqn8VLH4ofExry88P6j4e8H/s92
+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</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image4</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <VertAlignment>Center</VertAlignment>
+            </Image4>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Name>PageHeaderBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+        </PageHeaderBand1>
+        <PageFooterBand1 Ref="11" type="PageFooterBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,197.44,19,2</ClientRectangle>
+          <Components isList="true" count="8">
+            <Text37 Ref="12" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>12.4,0.32,5.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8,Bold</Font>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text37</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>معاون مدیر عامل/ مدیریت منطقه / رئیس شعبه</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text37>
+            <Text38 Ref="13" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>8,0.32,4.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8</Font>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text38</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>{ReportObject.BranchName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text38>
+            <Text39 Ref="14" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.2,0.92,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text39</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>آقا /خانم</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text39>
+            <Text40 Ref="15" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>9.8,0.92,4.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8</Font>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text40</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>{ReportObject.BankRepresentativeName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text40>
+            <Text41 Ref="16" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.6,0.32,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text41</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>مدیر عامل شرکت</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text41>
+            <Text43 Ref="17" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.6,0.92,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text43</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>آقا /خانم</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text43>
+            <Text44 Ref="18" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0,0.92,5.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8</Font>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text44</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>{ReportObject.ContractSignatoryName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>DataColumn</Type>
+            </Text44>
+            <Text42 Ref="19" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,0.32,5.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8</Font>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text42</Name>
+              <Page isRef="3" />
+              <Parent isRef="11" />
+              <Text>{ReportObject.SecondPartyName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text42>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Name>PageFooterBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+        </PageFooterBand1>
+        <ReportTitleBand1 Ref="20" type="ReportTitleBand" isKey="true">
+          <Border>None;Black;2;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,4.2,19,2.2</ClientRectangle>
+          <Components isList="true" count="1">
+            <Text5 Ref="21" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,0,18.6,2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.4</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text5</Name>
+              <Page isRef="3" />
+              <Parent isRef="20" />
+              <Text>بسمه تعالي 
+تفاهم نامه</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text5>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Expressions isList="true" count="0" />
+          <Name>ReportTitleBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <UseParentStyles>True</UseParentStyles>
+        </ReportTitleBand1>
+        <MainData Ref="22" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <CanGrow>False</CanGrow>
+          <ClientRectangle>0,7.2,19,169</ClientRectangle>
+          <Components isList="true" count="55">
+            <Text9 Ref="23" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,10.4,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text9</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 2 - مدت تفاهم نامه : </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text9>
+            <Text12 Ref="24" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,21.6,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text12</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 3 - توافقات بانک : </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text12>
+            <Text13 Ref="25" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,22.4,18.6,12</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text13</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>1-3- بانک موافقت نمود پس از اعلام نظر شرکت،یکی از طرح های تسهیلاتی "کارنووام" یا "تسریع" از                                               را برای استفاده ایشان فعال نماید.
+2-3 - بانک موافقت نمود نسبت به افتتاح حساب و صدور کارت بانکی برای پرسنل شرکت مطابق مقررات و دستورالعمل های جاری بانک و بانک مرکزی جمهوری اسلامی ایران اقدام نماید.
+3-3 - بانک موافقت نمود بر اساس شرایط و ضوابط طرح ها،در چارچوب قوانین و مقررات شورای پول و اعتبار و بانک مرکزی جمهوری اسلامی ایران و بر اساس اعتبارسنجی توسط ارکان اعتباری،وفق بخش نامه های های جاری بانک نسبت به پرداخت تسهیلات به شرکت و پرسنل زیر مجموعه شرکت طرف قرارداد اقدام نماید.
+4-3 - بانک موافقت نمود متناسب با مبلغ واریزی حقوق ماهانه پرسنل معرفی شده و محصول انتخابی شرکت در تفاهم نامه،بر اساس ضوابط و شرایط طرح ها،حد اعتباری ایجاد نماید.
+5-3 - بانک موافقت نمود در صورت انتخاب                                 و یکی از ردیف های مندرج در جدول ذیل (شماره 1) از سوی شرکت، بر اساس شرایط  انتخاب شده مبلغ میانگین تجمیعی حساب های حقوقی پرسنل شرکت را ملاک میانگین گیری و تخصص تسهیلات قرار داده و در پایان دوره میانگین گیری نسبت به پرداخت تسهیلات به معرفی شدگان شرکت در چارچوب ضوابط و مقررات بانک مرکزی جمهوری اسلامی ایران و بخش نامه های داخلی بانک و هم چنین رعایت الگوی هزینه و فایده،اقدام نماید.
+</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text13>
+            <Image1 Ref="26" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.4,35.2,18.2,5.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <HorAlignment>Center</HorAlignment>
+              <IconColor>68, 114, 196</IconColor>
+              <ImageBytes>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAIBAQIBAQICAgICAgICAwUDAwMDAwYEBAMFBwYHBwcG
+BwcICQsJCAgKCAcHCg0KCgsMDAwMBwkODw0MDgsMDAz/2wBDAQICAgMDAwYDAwYMCAcIDAwMDAwM
+DAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAz/wAARCADTAoQDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6u/4J
+3/8AKP8A+Bn/AGT7QP8A0229exV47/wTv/5R/wDwM/7J9oH/AKbbevYq/S6H8OPoj5Kp8bCiiitS
+AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAC
+o7y8i0+0lnnljgggQySSSMFSNQMliTwAB1NSV8ZfFn9o7x9+0946+Inwx0L4bazffC7xD4Q8R6NH
+4kl0zbby3cCT2UjLcrcMGLXay2ws3t45SEE6yNG20Y1aqgvNmkIczPsmzvItQtIp4JY54J0Ekckb
+BkkUjIYEcEEdDUlfN8nx3+IPwg/aK+Gfw+u/Cdk3hLxLoTafbXbXNsLmbVLbT5ruQKwuzJsVbfym
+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</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image1</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <UseParentStyles>True</UseParentStyles>
+            </Image1>
+            <Text14 Ref="27" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,43.8,18.6,3.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>6-3- بانک موافقت نمود در صورت انتخاب                               از سوی شرکت،ضمن محاسبه میزان کل حقوق واریزی به حساب پرسنل ایشان،به صورت ماهانه براساس شرایط انتخابی شرکت از جدول شماره 2 نسبت به تعیین سقف جمعی تسهیلات قابل اعطاء به معرفی شدگان در همان ماه طبق ضوابط و مقررات بانک مرکزی جمهوری اسلامی ایزان و بخش نامه های داخلی بانک و هم چنین رعایت الگوی هزینه و فایده،اقدام نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text14>
+            <Text16 Ref="28" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.4,65.4,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>2-7-3- محصول اعتباری - تسهیلاتی کالانو</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text16>
+            <Text20 Ref="29" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,86.8,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text20</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 4 - توافقات شرکت :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text20>
+            <Text21 Ref="30" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,87.4,18.6,1.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text21</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>1-4- شرکت موافقت نمود یکی از طرح های تسهیلاتی "کارنووام" یا "تسریع" از "بسته ارزش حقوق بگیران (کارنو)" را برای استفاده انتخاب نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text21>
+            <Text22 Ref="31" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,114.6,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text22</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 5 - وثایق و تضامین : </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text22>
+            <Text24 Ref="32" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,115.2,18.6,1.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text24</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>وثایق و تضامین هر یک از طرح های تسهیلاتی کارنووام و تسریع به شرح ذیل می باشد و شرکت می بایست یکی از موارد را بر اساس طرح تسهیلاتی موردنظر خود انتخاب نماید :
+
+</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text24>
+            <Text25 Ref="33" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,116.8,18.6,6.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text25</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>1-5- وثایق و تضامین طرح تسهیلاتی کارنووام یکی از موارد ذیل می باشد:
+1-1-5- شرکت متعهد گردید بابت انواع تسهیلات و اعتبارهای تخصیصی به مدیران و پرسنل معرفی شده،نسبت به قبول  ضمانت تسهیلات مزبور یا صدور گواهی کسر از حقوق فردی یا تجمیعی و یا هر دو (حسب شرایط بانک) اقدام نماید.همچنین در فرض ضمانت همکاران،شرایط را تسهیل و مقدمات تکمیل فرم ها و قراردادهای لازم توسط متقاضی و ضامنین را فراهم نموده و تسویه حساب شرکت با هریک از گیرندگان تسهیلات، پس از اطلاع به بانک و تعیین تکلیف بدهی ایشان صورت پذیرد.
+2-1-5- اخذ وثایق و تضامین از تسهیلات گیرنده (پرسنل معرفی شده) متناسب با رتبه اعتباری و ارائه تضامین مورد پذیرش بانک با رعایت بهداشت اعتباری و ضوابط و مقررات و دستورالعمل های بانک مرکزی ج.ا.ا و بخش نامه های داخلی بانک، صورت پذیرد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text25>
+            <Text26 Ref="34" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,133.8,18.6,2.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text26</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>اجرای مفاد این تفاهم نامه در بانک بر عهده {ReportObject.BranchName} و نظارت آن بر عهده {ReportObject.MemorandumSupervisor} می باشد.لذا کلیه امور هماهنگی،اجرایی،اطلاع رسانی و مکاتبات فی مابین بانک و شرکت طبق مفاد این تفاهم نامه بایستی از طریق شعبه عامل انجام گیرد.به موجب این تفاهم نامه {ReportObject.MemorandumSupervisor} به عنوان ناظر و متولی اجرای صحیح تفاهم نامه در محدوده وظایف ذیل نظارت می نماید :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text26>
+            <Text27 Ref="35" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,138.8,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text27</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 7 - حل اختلاف :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text27>
+            <Text28 Ref="36" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,139.4,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text28</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>در صورت بروز هر گونه اختلاف در خصوص اجراي مفاد اين تفاهم نامه و یا تفسیر و تعبیر هریک از مفاد آن،طرفين مساعي لازم را در جهت رفع و حصول تفاهم از طريق مذاكره با شعبه عامل،اداره بانکداری شخصی و یا عندالزوم با مراجعه به محاکم و مراجع صالح قضایی حل و فصل نمایند</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text28>
+            <Text29 Ref="37" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,142,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text29</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 8 - حوادث قهریه /غیر مترقبه :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text29>
+            <Text45 Ref="38" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanBreak>True</CanBreak>
+              <ClientRectangle>0.2,142.6,18.6,3.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text45</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>در شرایط اضطرار یا حوادث غیر مترقبه از قبیل زلزله،سیل،آتش سوزی،طوفان،جنگ،اغتشاش و سایر موارد مشابه که رفع آن خارج از حیطه قدرت طرفین است و در اثر آن هر یک از طرفین قادر به انجام تعهدات خود نباشند باید مراتب را بلافاصله پس از وقوع کتبا به طرف دیگر اطلاع دهند.در این صورت تفاهم نامه حداکثر به مدت 3 ماه به حالت تعلیق در آمده و مسئولیتی متوجه طرفین نخواهد بود و در صورتیکه بیش از 3 ماه به طول انجامد،طرفین نسبت به ادامه یا فسخ آن تفاهم نامه مذاکره و تصمیم گیری خواهند نمود.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text45>
+            <Text31 Ref="39" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,152.8,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text31</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 9 - فسخ :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text31>
+            <Text7 Ref="40" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,5.8,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text7</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 1 - موضوع تفاهم نامه : </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text7>
+            <Text8 Ref="41" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,6.6,18.6,3.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text8</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <ShiftMode>OnlyInWidthOfComponent</ShiftMode>
+              <Text>موضوع این تفاهم نامه عبارت است از ارتقاء و گسترش سطح همکاری های فی مابین بانک و شرکت در چارجوب قوانین پولی و بانکی کشور،افتتاح حساب حقوق پرسنل نزد بانک،تداوم همکاری و حفظ تعامل از طریق فعالیت مستمر این حساب ها و استفاده ایشان از محصولات موجود در                                                          مشتمل  بر طرح های تسهیلاتی "کارنووام"،"تسریع"،محصول BNPL و محصول اعتباری-تسهیلاتی کالانو مطابق با ضوابط و دستورالعمل های جاری بانک و بانک مرکزی جمهوری اسلامی ایران.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text8>
+            <Text10 Ref="42" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,11.2,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>مدت اعتبار تفاهم نامه از تاریخ امضاء به مدت              شمسی از تاریخ  {ReportObject.StartDateFa}  تا  {ReportObject.EndDateFa}  می باشد که در پایان این مدت و در صورت عدم اعلام هر یک از طرفین مبنی بر خاتمه تفاهم نامه،برای یک دوره دیگر جاری و  به قوت خود باقی مانده و در صورت عدم تمایل طرفین به ادامه همکاری،مراتب می بایست حداقل یک ماه قبل از سررسید تفاهم نامه،کتبا اعلام گردد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text10>
+            <Text11 Ref="43" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,14,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <LineSpacing>1.4</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text11</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>تبصره : </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text11>
+            <Text47 Ref="44" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,14.8,18.6,1.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text47</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>در صورت فسخ،انقضاء و عدم تمدید تفاهم نامه،کلیه قرارداد تسهیلاتی و تعهدات شرکت و پرسنل تا تسویه کامل دیون و ایفای تعهدات طبق دفاتر بانک کماکان به قوت و اعتبار خود باقی خواهد بود.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text47>
+            <Text32 Ref="45" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,153.6,18.6,3.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text32</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>هر یک از طرفین قبل از انقضای مدت تفاهم نامه،به دلیل عدم تمایل به ادامه همکاری یا عدم انجام وظایف و تعهدات مندرج در این تفاهم نامه،با اعلام کتبی و یک ماه زودتر امکان فسخ تفاهم نامه را دارند.بدیهی است در صورت فسخ تفاهم نامه،کلیه تعهدات ناشی از آن بخش از تفاهم نامه که به مرحله اجرا درآمده تا تسویه کامل بدهی ها و تعهدات ایجاد شده به قوت خود باقی است و طرفین ملزم به انجام کامل آن می باشند.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text32>
+            <Text34 Ref="46" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,158.2,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text34</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>نشانی های مذکور در صدر تفاهم نامه،به منزله اقامتگاه قانوني طرفين مي باشد و هر گونه اوراق قضایي و اجرایی و مكاتبات و مراسلات به نشانی های مندرج فوق الذکر ارسال و ابلاغ مي گردد.درصورت تغيير نشاني طرفين موظفند ظرف مدت 10 روز يكديگر را در قبال اخذ رسید کتبی مطلع نمايند.در غير اينصورت كليه ابلاغ ها صحیح تلقي و عذر عدم اطلاع پذيرفته نمي باشد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text34>
+            <Text35 Ref="47" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,161,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text35</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 11 - نسخ تفاهم نامه :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text35>
+            <Text33 Ref="48" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,157.4,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text33</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 10 - اقامتگاه قانونی :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text33>
+            <Text36 Ref="49" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,162,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text36</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>این تفاهم نامه در 11 ماده و 2 نسخه که دارای متن و اعتبار واحد می باشند  تنظیم و در تاریخ   /   /  14  امضاء و مبادله گردید. بر اساس این تفاهم نامه،به منظور بهره مندی از سبد خدمات و محصولات "بسته ارزش پیشنهادی کارکنان (کارنو)"،موارد به شرح ذیل از سوی شرکت تعیین گردید:</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text36>
+            <Text6 Ref="50" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,88.8,18.6,13.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text6</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>تبصره: در صورت انتخاب هر یک از طرح های تسهیلاتی فوق الذکر،شرکت می بایست تا پایان مدت تفاهم نامه صرفا از همان طرح تسهیلاتی برای پرسنل خود استفاده نماید.
+4-2- شرکت موافقت نمود نسبت به افتتاح حساب نزد بانک تجارت و تجمیع عمده منابع خود اقدام نموده و کلیه فعالیت های فی مابین خود با ادارات زیر مجموعه را از طریق حساب های خود نزد بانک انجام دهد.
+4-3- شرکت موافقت نمود به منظور استفاده پرسنل از خدمات و محصولات بسته ارزش پیشنهادی حقوق بگیران (کارنو)،نسبت به معرفی مدیران و پرسنل جهت افتتاح حساب و واریز حقوق نزد بانک تجارت اقدام نماید.
+4-4 شرکت موافقت نمود پس از انتخاب یکی از شرایط مربوط به طرح تسهیلاتی کارنووام یا تسریع،نسبت به معرفی پرسنل معرفی شده در آن دوره،از سقف جمعی تسهیلات تخصیص داده شده در همان دوره و همچنین سقف اعتبار فرد معرفی شده (سقف اعلامی بانک مرکزی) بیشتر نباشد،اقدام نماید.
+5-4 شرکت با علم و آگاهی به اینکه محصولات بسته ارزش پیشنهادی حقوق بگیران (کارنو) متناسب با فعالیت حساب حقوق پرسنل به ترتیب در مواعد زمانی مختلف به پرسنل ارائه می شود،موافقت نمود به منظور بهره مندی و استفاده حداکثری مشمولین و پرسنل از کلیه خدمات موجود در این بسته و برخورداری از سقف تسهیلات و اعتبارهای تخصیصی،نسبت به حفظ و ماندگاری حساب حقوق ایشان نزد بانک و تجمیع کلیه واریزی های پرسنل به حساب های مزبور اقدام نماید.
+6-4 شرکت موافقت نمود در صورت اضافه شدن پرسنل جدید،نسبت به معرفی این دسته از افراد به شعبه عامل جهت افتتاح حساب حقوق،اقدام نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text6>
+            <Text50 Ref="51" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,133.2,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text50</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>ماده 6 - اجرا و نظارت بر تفاهم نامه :</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text50>
+            <Image2 Ref="52" type="Image" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,48.2,17.6,7.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <HorAlignment>Right</HorAlignment>
+              <IconColor>68, 114, 196</IconColor>
+              <ImageBytes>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
+gg==</ImageBytes>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image2</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+            </Image2>
+            <Text46 Ref="53" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,79.4,18.6,6.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text46</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>11-3- بانک موافقت نمود نسبت به صدور انواع کارت های الکترونیک مشتمل بر تجارت کارت، کارت هدیه با مبالغ مختلف، کارت خرید قابل شارژ و ... برای شرکت در چارچوب ضوابط و دستورالعمل های های بانک مرکزی جمهوری اسلامی ایران و یانک اقدام نماید.
+12-3- بانک موافقت نمود نسبت به ارائه خدمات مشاوره ای و آموزشی شرکت در امور بانکی و اعتباری اقدام نماید.
+13-3- بانک موافقت نمود فرم های مرتبط با افتتاح حساب را در اختیار شرکت قرار داده و پس از تحویل فرم های تکمیل شده توسط صاحب حساب، نسبت به انجام عملیات افتتاح حساب اقدام نماید.
+14-3- بانک موافقت نمود ساختار فایل افتتاح حساب سیستمی را بر اساس نرم افزارها و سیستم های عملیاتی خود تعیین نموده و نسخه از فرمت مذکور را در اختیار شرکت قرار دهد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text46>
+            <Text17 Ref="54" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.4,66.2,18.6,4.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text17</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>متقاضیان این محصول می تواند رأساً و یا از طریق شرکت/سازمان/موسسه پرداخت کننده حقوق،به دو صورت حضوری (مراجعه به کلیه شعب بانک تجارت) و غیر حضوری (بستر باجت) نسبت به ثبت درخواست اعتبار خرید اقدام نماید.پس از تخصیص اعتبار به مشتری براساس ضوابط و شرایط طرح،به میزان اعتبار مصرف شده توسط ایشان تسهیلاتی در قالب عقد مرابحه/فروش اقساطی ماشین آلات با نرخ مصوب شورای پول و اعتبار و مدت باز پرداخت حداکثر 36 ماه به نام مشتری،ایجاد نماید.در صورتی که مبلغ خرید مشتری از اعتبار تخصیصی وی بیشتر باشد،مابه التفاوت مبلغ به صورت نقدی توسط ایشان پرداخت می گردد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text17>
+            <Text52 Ref="55" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,55.4,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text52</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>7-3- بانک موافقت نمود در صورت حفظ و تداوم فعالیت حساب های حقوق پرسنل مطابق با شرایط و ضوابط و بخش نامه های جاری بانک و در راستای تامین مالی و افزایش قدرت خرید پرسنل،به ترتیب نسبت به ارائه و فعال سازی سایر محصولات بسته ارزش پیشنهادی حقوق بگیران (کارنو) به شرح ذیل برای پرسنل شرکت اقدام نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text52>
+            <Text51 Ref="56" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,74.8,18.6,4.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text51</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>9-3- بانک موافقت نمود امکان بهره برداری شرکت از خدمات سوپر مارکت مالی بانک نظیر شرکت های بیمه تجارت نو،کارگزاری بانک تجارت،شرکت خدمات گردشگری آهوان،باشگاه مشتریان و صرافی تجارت را با انعقاد قرارداد و توافقات مالی جداگانه با شرکت های مزبور فراهم نماید.
+10-3- بانک موافقت نمود در صورت جذب حداکثری واحدهای زیر مجموعه شرکت،از ظرفیت های باشگاه مشتریان نسبت به طراحی زیر باشگاه ویژه شرکت و واحدهای زیر مجموعه آن و هم چنین برگزاری جشنواره های تخصصی برای ایشان اقدام نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text51>
+            <Text53 Ref="57" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,164.8,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text53</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>1- تعداد          پرسنل جهت افتتاح حساب و واریز ماهیانه حداقل مبلغ                           ریال حقوق نزد بانک تجارت معرفی می گردد.
+2- طرح تسهیلای تسریع جهت استفاده از سوی شرکت انتخاب و مقرر گردید شرکت پس از واریز حقوق پرسنل در هر ماه، نسبت به انتخاب یکی از ردیف های مندرج در جدول (شماره 2) جهت پرداخت تسهیلات اقدام نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text53>
+            <Text57 Ref="58" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,146.2,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <LineSpacing>1.4</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text57</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>تبصره : </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text57>
+            <Text56 Ref="59" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanBreak>True</CanBreak>
+              <ClientRectangle>0.2,146.8,18.6,1.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text56</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>تحریم جز حوادث غیر مترقبه نبوده و شرکت متعهد به انجام کلیه تعهدات خود می باشد و حق هر گونه ادعا و اعتراضی در این خصوص را جزئا و کلا از خود سلب و ساقط نمود.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text56>
+            <Text58 Ref="60" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,136.2,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text58</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>. بررسی و نظارت مستمر بر اجرای تعهدات توسط شرکت
+. احراز قوه قاهره و حدوث شرایط تعدیل تفاهم نامه
+. تمدید تفاهم نامه و اعلام شرایط  جدید قبل از خاتمه تفاهم نامه</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text58>
+            <Text30 Ref="61" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>7.4,47.6,5.4,0.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.4</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text30</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>جدول شماره 1 : شرایط تسهیلات تسریع</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text30>
+            <Text59 Ref="62" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,58.6,18.6,5</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text59</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>متقاضیان این محصول از محل اعتبار تخصیصی از سوی بانک، امکان خرید اعتباری بدون سود و کارمزد بر روی پلتفرم شبکه پذیرندگی طرف قرارداد بانک تجارت، به صورت غیر حضوری و در بستر باجت را خواهند داشت. مشتری می تواند در طی ماه تا سقف اعتبار تخصیصی بانک، نسبت به خرید کالاها و خدمات مورد نظر خود اقدام نموده و در پایان ماه و طی نمودن دوره تنفس (یکم تا 5 ماه بعد) نسبت به پرداخت و تسویه بدهی اقدام نماید. اعتبار مشتری با بازپرداخت به موقع بدهی، به صورت گردان برای دوره بعدی شارژ می گردد و در صورت عدم تامین مبلغ و تسویه بدهی توسط مشتری، بانک به میزان اعتبار مصرف شده، تسهیلات با نرخ سود مصوب شورای پول و اعتبار و بر پایه عقد مرابحه برای ایشان ایجاد نموده و مشتری می بایست در بازه زمانی یک ماهه نسبت به تسویه آن اقدام نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text59>
+            <Text15 Ref="63" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,71.8,18.6,2.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>8-3- بانک موافقت نمود خدمات بانکی مورد نیاز شرکت،اعم از افتتاح حساب های ریالی و ارزی،خدمات بانکداری الکترونیکی،فعال سازی اینترنت بانک حقوقی ویژه فرا،تخصیص و فعال سازی پایانه فروش و درگاه پرداخت اینترنتی و ... را در چارچوب ضوابط و مقررات بانک مرکزی جمهوری اسلامی ایران و بانک،ارائه نماید.
+</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text15>
+            <Text60 Ref="64" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,58,18.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text60</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>1-7-3- محصول BNPL (الان بخر، بعدا پرداخت کن)</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text60>
+            <Text18 Ref="65" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.2,123.2,18.6,5.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text18</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>2-5- وثایق و تضامین طرح تسهیلاتی تسریع یکی از موارد ذیل می باشد:
+1-2-5- شرکت متعهد گردید نسبت به ضمانت باز پرداخت اقساط تسهیلات و اعتبارهای تخصیصی به مدیران و پرسنل معرفی شده از سوی شرکت (حتی در صورت قطع ارتباط پرسنل با شرکت) اقدام نماید و تسویه حساب شرکت با هر یک از گیرندگان تسهیلات، پس از اطلاع به بانک و تعیین تکلیف بدهی ایشان صورت پذیرد.
+2-2-5- اخذ وثایق و تضامین از تسهیلات گیرنده (پرسنل معرفی شده) متناسب با رتبه اعتباری و میزان تسهیلات اعطایی براساس ضوابط و مقررات و دستورالعمل های بانک مرکزی ج.ا.ا و بخش نامه های داخلی بانک،دو مورد از موارد ذیل می باشد:</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text18>
+            <Text49 Ref="66" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,102.2,18.6,6.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text49</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>7-4 شرکت موافقت نمود ضمن اطلاع و آگاهی از نحوه شرایط افتتاح حساب سیستمی بر اساس دستورالعمل مربوطه بانک،تمامی مسئولیت و عواقب احتمالی مرتبط با افتتاح حساب را بپذیرد و بانک درخواست ارائه شده را به منزله درخواست صاحب تلقی نموده و هیچگونه مسئولیتی بر عهده بانک نخواهد بود.
+8-4 شرکت موافقت نمود به محض اعلام بانک مبنی بر عدم بازپرداخت اقساط تسهیلات و اعتبارهای تخصیصی موضوع این تفاهم نامه، با توجه به ابزارهای نظارتی موجود در وصول اقساط نهایت همکاری را با بانک داشته باشد.
+9-4 شرکت موافقت نمود در راستای اطلاع رسانی موضوع تفاهم نامه به پرسنل زیر مجموعه،از طریق کانال های ارتباطی خود اقدام نموده و در خصوص فعالیت های اطلاع رسانی و ترغیبی نهایت همکاری را با بانک داشته باشد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text49>
+            <Text19 Ref="67" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,109.2,18.6,5.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>10-4 شرکت موافقت نمود هر گونه تغییرات در اعضای هیات مدیره یا افراد دارای حق امضاء اسناد و سایر افراد که در راستای اجرای این تفاهم نامه به بانک معرفی گردیده اند را کتبا و در کوتاه ترین زمان ممکن به بانک اعلام نماید.
+11-4 شرکت موافقت نمود احدی از پرسنل خود را به عنوان رابط معرفی و شماره تماس ایشان را به بانک اعلام نماید.
+12-4 شرکت موافقت نمود طبق فرمت اعلامی نسبت به تکمیل و ارائه اطلاعات به بانک جهت افتتاح حساب اقدام نماید.
+13-4 شرکت موافقت نمود که بانک کلیه کارمزدها و هزینه های مرتبط با افتتاح حساب و صدور کارت را از مانده حساب های مفتوحه و یا حساب شرکت براساس ضوابط و مقررات و دستورالعمل های بانک مرکزی و بخش نامه های داخلی بانک برداشت نماید.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text19>
+            <Text62 Ref="68" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,130.8,18.6,2.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>10,10,0,0</Margins>
+              <Name>Text62</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>1- گواهی کسر از حقوق صادره از سوی شرکت
+2- سفته با ضمانت یک نفر ضامن معتبر (همکار پرسنل متقاضی/ کاسب دارای پروانه کسب/ شخص مورد تایید شعبه)
+3- قرارداد لازم الاجرا</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text62>
+            <Text64 Ref="69" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>11.2,11.2,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text64</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>یک سال</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text64>
+            <Text65 Ref="70" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>9.45,30.47,3.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text65</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>طرح تسهیلاتی کارنووام</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text65>
+            <Text66 Ref="71" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>9.95,43.8,3.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text66</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>طرح تسهیلاتی تسریع</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text66>
+            <Text68 Ref="72" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10,8.43,6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text68</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>بسته ارزش پیشنهادی حقوق بگیران (کارنو)</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text68>
+            <Text69 Ref="73" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,22.4,4.8,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text69</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>"بسته ارزش حقوق بگیران (کارنو)"</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text69>
+            <Text23 Ref="74" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.6,164.78,1,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text23</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.MaxPeopleIncluded}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text23>
+            <Text67 Ref="75" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.6,164.8,2.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10,Bold</Font>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text67</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>{ReportObject.CeilingObligation}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="76" type="CustomFormat" isKey="true">
+                <StringFormat>#,#</StringFormat>
+              </TextFormat>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>DataColumn</Type>
+            </Text67>
+            <Text73 Ref="77" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.8,34.6,5.4,0.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),8</Font>
+              <HorAlignment>Center</HorAlignment>
+              <LineSpacing>1.4</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text73</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />
+              <Text>جدول شماره 1 : شرایط تسهیلات کارنووام</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text73>
+            <Text48 Ref="78" type="Text" isKey="true">
+              <AllowHtmlTags>True</AllowHtmlTags>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.2,18.6,5.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>B Nazanin,10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text48</Name>
+              <Page isRef="3" />
+              <Parent isRef="22" />              
+              <Text>این تفاهم نامه فی ما بین بانک تجارت (سهامی عام) به شماره ثبت 38027 مورخ 1359/04/28 نزد اداره ثبت شرکت ها و موسسات غیر تجاری، به شناسه ملی 10100834460 به مدیریت عاملی جناب آقای هادی اخلاقی فیض آثار و به نمایندگی جناب آقای/سرکار خانم {ReportObject.BankRepresentativeName} معاون مدیر عامل/ مدیریت شعب/ رئیس {ReportObject.BranchName} به شماره ملی {ReportObject.BankRepresentativeNationalCode} به نشانی : {ReportObject.FirstPartyAddress} کد پستی {ReportObject.FirstPartyPostalCode} تلفن {ReportObject.FirstPartyPhoneNumber} که در این تفاهم نامه به اختصار "بانک" نامیده می شود و شرکت /سازمان/ موسسه {ReportObject.SecondPartyName} به شناسه ملی {ReportObject.ContractingPartyNationalID} با مدیریت عاملی جناب آقای/ سرکارخانوم {ReportObject.SecondPartyManagementName} به نشانی : {ReportObject.SecondPartyAddress} تلفن {ReportObject.PhoneSecondParty} که در این تفاهم نامه اختصارا "شرکت" نامیده می شود، به شرح مفاد ذیل منعقد و طرفین ملزم به رعایت و اجرای مفاد آن گردیدند. </Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text48>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <Expressions isList="true" count="0" />
+          <Filters isList="true" count="0" />
+          <Name>MainData</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <RightToLeft>True</RightToLeft>
+          <Sort isList="true" count="0" />
+        </MainData>
+        <IsPersonelBankTrue Ref="79" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,177,19,3</ClientRectangle>
+          <Components isList="true" count="1">
+            <Text55 Ref="80" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.2,18.6,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text55</Name>
+              <Page isRef="3" />
+              <Parent isRef="79" />
+              <Text>3- شرکت متعهد گردید نسبت به ضمانت باز پرداخت اقساط تسهیلات و اعتبارهای تخصیصی به مدیران و پرسنل معرفی شده از سوی شرکت (حتی در صورت قطع ارتباط پرسنل با شرکت) اقدام نماید و تسویه حساب شرکت با هریک از گیرندگان تسهیلات،پس از اطلاع به بانک و تعیین تکلیف بدهی ایشان صورت پذیرد.</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text55>
+          </Components>
+          <Conditions isList="true" count="1">
+            <value>ReportObject.WarrantyResponsibility,EqualTo,false,,Boolean,Red,Transparent,Arial_x002C_8,False,False,,,None</value>
+          </Conditions>
+          <Expressions isList="true" count="0" />
+          <Filters isList="true" count="0" />
+          <Name>IsPersonelBankTrue</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </IsPersonelBankTrue>
+        <IsPersonelBankFalse Ref="81" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,180.8,19,5.8</ClientRectangle>
+          <Components isList="true" count="1">
+            <Text54 Ref="82" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.2,18.6,5.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Expressions isList="true" count="0" />
+              <Font>IRANSansWeb(FaNum),10</Font>
+              <HorAlignment>Width</HorAlignment>
+              <LineSpacing>1.7</LineSpacing>
+              <Margins>0,10,0,0</Margins>
+              <Name>Text54</Name>
+              <Page isRef="3" />
+              <Parent isRef="81" />
+              <Text>3- به درخواست شرکت،وثایق و تضامین لازم جهت اعطاء تسهیلات تسریع از تسهیلات گیرنده (پرسنل معرفی شده) ،متناسب با رتبه اعتباری ایشان و میزان تسهیلات اعطایی براساس ضوابط و مقررات و دستورالعمل های بانک مرکزی ج.ا.ا و بخشنامه های داخلی بانک ، دو مورد از موارد ذیل می باشد :
+1- گواهی کسر از حقوق صادره از سوی شرکت
+2- سفته با ضمانت یک نفر ضامن معتبر (همکار پرسنل متقاضی/کاسبد دارای پروانه کسب/شخص مورد تایید شعبه)
+3- قرارداد لازم الاجرا</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,RightToLeft=True,,WordWrap=True,A=0</TextOptions>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text54>
+          </Components>
+          <Conditions isList="true" count="1">
+            <value>ReportObject.WarrantyResponsibility,EqualTo,true,,Boolean,Red,Transparent,Arial_x002C_8,False,False,,,None</value>
+          </Conditions>
+          <Expressions isList="true" count="0" />
+          <Filters isList="true" count="0" />
+          <Name>IsPersonelBankFalse</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </IsPersonelBankFalse>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Expressions isList="true" count="0" />
+      <Guid>84c6372608c944799af2c092435f0ccd</Guid>
+      <Margins>1,1,1,1</Margins>
+      <Name>Page2</Name>
+      <PageHeight>29.7</PageHeight>
+      <PageWidth>21</PageWidth>
+      <PrintHeadersFootersFromPreviousPage>True</PrintHeadersFootersFromPreviousPage>
+      <Report isRef="0" />
+    </Page2>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>4/15/2025 10:39:23 AM</ReportChanged>
+  <ReportCreated>11/16/2022 10:24:50 AM</ReportCreated>
+  <ReportFile>c:\users\seify.h\desktop\contract.mrt</ReportFile>
+  <ReportGuid>cb4f8a19ea2a4422a2f6c5174156dba9</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2023.1.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WindowsTools.EndPoint.WebApi</name>
+    </assembly>
+    <members>
+        <member name="M:WindowsTools.EndPoint.WebApi.Controllers.SampleController.Add(WindowsTools.Domain.DTO.AddSampleDTO)">
+            <summary>
+            اضافه کردن سمپل جدید
+            </summary>
+            <param name="model"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

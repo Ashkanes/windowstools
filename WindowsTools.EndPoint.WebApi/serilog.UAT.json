@@ -1,0 +1,19 @@
+{
+  "Serilog": {
+    "WriteTo": [
+      {
+        "Name": "Elasticsearch",
+        "Args": {
+          "nodeUris": "http://10.40.41.92:9200/;",
+          "indexFormat": "uat_WindowsTools_{0:yyyy.MM}"
+        }
+      }
+      //{
+      //  "Name": "MSSqlServer",
+      //  "Args": {
+      //    "connectionString": "Data Source=10.40.95.196;Initial Catalog=WindowsTools;User Id=sa;password=Ch!sT@1402;TrustServerCertificate=True"
+      //  }
+      //}
+    ]
+  }
+}

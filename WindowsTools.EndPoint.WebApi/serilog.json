@@ -1,0 +1,50 @@
+{  
+  "Serilog": {
+    "MinimumLevel": {
+      "Default": "Debug",
+      "Override": {
+        "Microsoft": "Warning",
+        "System": "Warning",
+        "MassTransit": "Warning",
+        "Microsoft.EntityFrameworkCore.Query": "Error",
+        "Quartz.Core": "Information"
+      }
+    },
+    "WriteTo": [
+      {
+        "Name": "Elasticsearch",
+        "Args": {
+          "emitEventFailure": "WriteToFailureSink",
+          "failureSink": "TATA.Common.Serilog.ElasticToSqlServerFailureSink,TATA.Common"
+        }
+      },
+      {
+        "Name": "MSSqlServer",
+        "Args": {
+          "tableName": "Logs",
+          "autoCreateSqlTable": true,
+          "restrictedToMinimumLevel": "Error",
+          "columnOptionsSection": {
+            "addStandardColumns": [ "LogEvent" ],
+            "removeStandardColumns": [ "Properties" ]
+          }
+        }
+      }
+      //{
+      //  "Name": "File",
+      //  "Args": {
+      //    "path": "Logs/log_.txt",
+      //    "rollingInterval": "Day",
+      //    "retainedFileCountLimit": null,
+      //    "fileSizeLimitBytes": 10000000, // 10MB
+      //    "rollOnFileSizeLimit": true,
+      //    "outputTemplate": "{Timestamp:yyyy-MM-dd HH:mm:ss.fff zzz} [{Level}] [{SourceContext}] [{Url}] [{HttpStatusCode}] [{ElapsedTime}] [{RequestBody}] [{BusinessExceptionMessage}] [{InnerExceptionMessage}] [{BusinessExceptionData}] {Message}{NewLine}{Exception}{NewLine}",
+      //    "formatter": "Serilog.Formatting.Json.JsonFormatter"
+      //  }
+      //}
+      //{
+      //  "Name": "Console"
+      //}
+    ]
+  }
+}

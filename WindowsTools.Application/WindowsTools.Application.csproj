@@ -1,0 +1,58 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<EnableWindowsTargeting>true</EnableWindowsTargeting>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>disable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="IService\Infrastructure\**" />
+	  <EmbeddedResource Remove="IService\Infrastructure\**" />
+	  <None Remove="IService\Infrastructure\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Compile Remove="Utilities\BusinessObjectHelper.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MassTransit" Version="8.0.7" />
+		<PackageReference Include="MassTransit.RabbitMQ" Version="8.0.7" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+
+        <PackageReference Include="Stimulsoft.Reports.Web.NetCore" Version="2020.2.1" />
+        <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.2.5" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="6.0.0" />
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+        <PackageReference Include="FreeSpire.PDF" Version="8.6.0" />
+        <PackageReference Include="QRCoder" Version="1.4.1" />
+		
+	</ItemGroup>
+    <ItemGroup>
+        <COMReference Include="Microsoft.Office.Interop.Word">
+            <WrapperTool>tlbimp</WrapperTool>
+            <VersionMinor>7</VersionMinor>
+            <VersionMajor>8</VersionMajor>
+            <Guid>00020905-0000-0000-c000-000000000046</Guid>
+            <Lcid>0</Lcid>
+            <Isolated>false</Isolated>
+            <EmbedInteropTypes>true</EmbedInteropTypes>
+        </COMReference>
+    </ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\WindowsTools.Domain\WindowsTools.Domain.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="TATA.Common">
+			<HintPath>..\WindowsTools.EndPoint.WebApi\SharedDll\TATA.Common.dll</HintPath>
+		</Reference>
+		<Reference Include="SharedModels">
+			<HintPath>..\WindowsTools.EndPoint.WebApi\SharedDll\SharedModels.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+</Project>

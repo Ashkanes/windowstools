@@ -1,0 +1,85 @@
+# To learn more about .editorconfig see https://aka.ms/editorconfigdocs
+
+# All files
+[*]
+indent_style = space
+
+# Xml files
+[*.xml]
+indent_size = 2
+
+
+# Define rule for private fields in cmelCase
+[*.{cs,vb}]
+################################################################## 
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+dotnet_naming_symbols.private_fields.required_modifiers = private
+dotnet_naming_symbols.private_fields.required_parent = type
+
+dotnet_naming_style.private_field_style.capitalization = camel_case
+dotnet_naming_style.private_field_style.required_prefix = _
+
+dotnet_naming_rule.pascal_case_private_fields.symbols = private_fields
+dotnet_naming_rule.pascal_case_private_fields.style = private_field_style
+dotnet_naming_rule.pascal_case_private_fields.severity = error
+################################################################## 
+dotnet_naming_symbols.type_names_symbols.applicable_kinds = class, struct, enum, delegate, property, method, event
+dotnet_naming_symbols.type_names_symbols.applicable_accessibilities = *
+
+dotnet_naming_symbols.public_field_symbols.applicable_kinds = field
+dotnet_naming_symbols.public_field_symbols.applicable_accessibilities = public
+
+
+dotnet_naming_style.pascal_case_style.capitalization = pascal_case
+dotnet_naming_style.pascal_case_style.required_prefix = 
+
+dotnet_naming_rule.pascal_case_method_and_types.symbols = type_names_symbols
+dotnet_naming_rule.pascal_case_method_and_types.style = pascal_case_style
+dotnet_naming_rule.pascal_case_method_and_types.severity = error
+
+dotnet_naming_rule.pascal_case_public_field.symbols = public_field_symbols
+dotnet_naming_rule.pascal_case_public_field.style = pascal_case_style
+dotnet_naming_rule.pascal_case_public_field.severity = error
+
+##################################################################
+dotnet_naming_symbols.interface_symbols.applicable_kinds = interface
+dotnet_naming_symbols.interface_symbols.applicable_accessibilities = *
+
+dotnet_naming_style.interface_style.capitalization = pascal_case
+dotnet_naming_style.interface_style.required_prefix = I
+
+dotnet_naming_rule.interface_should_start_with_I.symbols = interface_symbols
+dotnet_naming_rule.interface_should_start_with_I.style = interface_style
+dotnet_naming_rule.interface_should_start_with_I.severity = error
+##################################################################
+dotnet_naming_symbols.local_variable_symbols.applicable_kinds = local
+
+dotnet_naming_style.camel_case_style.capitalization = camel_case
+
+dotnet_naming_rule.local_variable_camelCase.symbols = local_variable_symbols
+dotnet_naming_rule.local_variable_camelCase.style = camel_case_style
+dotnet_naming_rule.local_variable_camelCase.severity = error
+##################################################################
+dotnet_naming_symbols.function_parameters_symbols.applicable_kinds = parameter
+
+dotnet_naming_rule.function_parameters_camelCase.symbols  = function_parameters_symbols
+dotnet_naming_rule.function_parameters_camelCase.style    = camel_case_style
+dotnet_naming_rule.function_parameters_camelCase.severity = error
+##################################################################
+# Style Definitions
+dotnet_naming_style.pascal_case_style.capitalization             = pascal_case
+#constant_fields symbols
+dotnet_naming_symbols.constant_fields.applicable_kinds            = field
+dotnet_naming_symbols.constant_fields.applicable_accessibilities  = *
+dotnet_naming_symbols.constant_fields.required_modifiers          = const
+
+# Use PascalCase for constant fields
+
+dotnet_naming_rule.constant_fields_should_be_pascal_case.symbols  = constant_fields
+dotnet_naming_rule.constant_fields_should_be_pascal_case.style    = pascal_case_style
+dotnet_naming_rule.constant_fields_should_be_pascal_case.severity = error
+##################################################################
+dotnet_style_require_accessibility_modifiers = for_non_interface_members:silent
+dotnet_style_readonly_field = true:suggestion
+dotnet_diagnostic.IDE1006.severity = error
